@@ -17,7 +17,7 @@ FetchContent_MakeAvailable(googletest)
 
 enable_testing()
 
-file(GLOB SOURCES "*.cpp")
+file(GLOB SOURCES "*.c" "*.cpp")
 add_executable(
   stats_test
   ${SOURCES}

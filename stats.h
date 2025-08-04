@@ -1,7 +1,14 @@
-#include <vector>
+#pragma once
 
-namespace Statistics {
-    // define the Stats structure here. See the tests to infer its properties
-    
-    Stats ComputeStatistics(const std::vector<___>& );
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+struct Stats {
+};
+
+struct Stats compute_statistics(const * numbers, int count);
+
+#ifdef __cplusplus
 }
+#endif
